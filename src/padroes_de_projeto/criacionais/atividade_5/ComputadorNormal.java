@@ -1,4 +1,4 @@
-package atividade_5;
+package padroes_de_projeto.criacionais.atividade_5;
 
 public class ComputadorNormal {
     public Computador criar(){

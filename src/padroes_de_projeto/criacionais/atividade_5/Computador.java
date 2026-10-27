@@ -1,6 +1,4 @@
-package atividade_5;
-
-import padroes_de_projeto.padrao_builder.Produto;
+package padroes_de_projeto.criacionais.atividade_5;
 
 public class Computador {
     private String placaMae;

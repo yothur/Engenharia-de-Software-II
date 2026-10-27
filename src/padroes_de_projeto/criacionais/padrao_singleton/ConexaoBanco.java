@@ -1,4 +1,4 @@
-package padroes_de_projeto.padrao_singleton;
+package padroes_de_projeto.criacionais.padrao_singleton;
 
 public class ConexaoBanco {
 

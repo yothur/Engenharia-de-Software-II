@@ -1,4 +1,4 @@
-package padroes_de_projeto.padrao_builder;
+package padroes_de_projeto.criacionais.padrao_builder;
 
 public class Produto {
     private String nome;

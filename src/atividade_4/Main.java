@@ -1,7 +1,5 @@
 package atividade_4;
 
-import padroes_de_projeto.padrao_factory.Caminhao;
-
 public class Main {
     public static void main(String[] args) {
 
